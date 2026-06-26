@@ -1,0 +1,9 @@
+// pages/ — Page-Level Components
+// Each file represents a top-level route page:
+// - Dashboard.tsx       — Main overview with risk charts
+// - Login.tsx           — Authentication page
+// - Register.tsx        — User registration
+// - Employees.tsx       — Employee roster and risk listing
+// - PredictionReport.tsx — Individual burnout prediction detail
+// - Settings.tsx        — User/admin settings
+// - NotFound.tsx        — 404 error page

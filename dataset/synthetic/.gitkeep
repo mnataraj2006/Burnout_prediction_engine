@@ -1,0 +1,6 @@
+# synthetic/ — Synthetically Generated Data
+# Fake but realistic datasets used for:
+#   - Development and testing without real employee data
+#   - UI demonstrations and demo mode
+#   - Model performance benchmarking
+# Generated using tools like Faker or SDV (Synthetic Data Vault).

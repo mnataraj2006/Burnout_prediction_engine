@@ -1,0 +1,3 @@
+// assets/ — Static Media Assets
+// Place images, SVG icons, fonts, and other binary assets here.
+// Import them directly in components: import logo from '@/assets/logo.svg'

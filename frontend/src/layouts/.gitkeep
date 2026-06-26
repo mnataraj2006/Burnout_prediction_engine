@@ -1,0 +1,5 @@
+// layouts/ — Layout Wrapper Components
+// Layout components provide shared page structure:
+// - DashboardLayout.tsx  — Sidebar + topbar for authenticated pages
+// - AuthLayout.tsx       — Centered card layout for login/register
+// - PublicLayout.tsx     — Full-width layout for public pages

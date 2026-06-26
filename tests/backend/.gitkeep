@@ -1,0 +1,8 @@
+# backend/ — Backend API Tests (pytest)
+# Tests for:
+#   - Authentication endpoints (login, token refresh, logout)
+#   - User management CRUD operations
+#   - Prediction endpoints (input validation, response schema)
+#   - Database session handling
+#   - JWT token validation
+# Run: pytest tests/backend/ -v --cov=app

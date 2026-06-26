@@ -1,0 +1,44 @@
+# ============================================================
+# render.yaml — Render.com Deployment Configuration
+# Defines web services and database for auto-deployment
+# ============================================================
+
+services:
+  # ── FastAPI Backend Web Service ────────────────────────────
+  - type: web
+    name: burnout-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && alembic upgrade head
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    plan: free
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: burnout-mysql
+          property: connectionString
+
+  # ── React Frontend Static Site ─────────────────────────────
+  - type: web
+    name: burnout-frontend
+    runtime: node
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    plan: free
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://burnout-backend.onrender.com
+
+# ── Managed Database ────────────────────────────────────────
+databases:
+  - name: burnout-mysql
+    databaseName: burnout_db
+    user: burnout_user
+    plan: free

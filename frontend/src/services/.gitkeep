@@ -1,0 +1,7 @@
+// services/ — API Client Modules
+// Each file wraps Axios calls for a specific resource:
+// - api.ts           — Axios instance with base URL + interceptors
+// - authService.ts   — login, logout, refresh token
+// - userService.ts   — CRUD for user profiles
+// - predictionService.ts — submit features, fetch predictions
+// - employeeService.ts   — employee management endpoints

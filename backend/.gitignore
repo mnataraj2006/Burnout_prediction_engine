@@ -1,0 +1,41 @@
+# ============================================================
+# Backend .gitignore — FastAPI / Python
+# ============================================================
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+*.so
+
+# Alembic (keep migrations, ignore logs)
+alembic/versions/__pycache__/
+
+# ML Models (large binaries — managed separately)
+*.pkl
+*.joblib
+ml_models/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+coverage.xml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store

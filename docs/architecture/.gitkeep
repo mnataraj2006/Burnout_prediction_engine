@@ -1,0 +1,6 @@
+# architecture/ — System Architecture Documentation
+# Contains:
+#   system-overview.md       — High-level component diagram description
+#   data-flow.md             — End-to-end data flow from ingestion to prediction
+#   adr/                     — Architectural Decision Records (ADRs)
+#   tech-stack-rationale.md  — Why each technology was chosen

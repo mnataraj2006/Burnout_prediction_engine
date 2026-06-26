@@ -1,0 +1,6 @@
+# models/ — Serialized Model Artifacts
+# Trained model files are stored here but excluded from Git.
+# Expected files after training:
+#   burnout_model.pkl      — XGBoost classifier
+#   scaler.pkl             — StandardScaler / preprocessing pipeline
+#   feature_names.json     — Ordered list of feature names used in training

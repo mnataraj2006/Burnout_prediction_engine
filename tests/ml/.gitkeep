@@ -1,0 +1,8 @@
+# ml/ — ML Pipeline Tests (pytest)
+# Tests for:
+#   - Data preprocessing functions (null handling, encoding, scaling)
+#   - Feature engineering correctness
+#   - Model artifact loading and inference shape
+#   - SHAP value generation (non-null, correct shape)
+#   - Input schema validation for prediction service
+# Run: pytest tests/ml/ -v

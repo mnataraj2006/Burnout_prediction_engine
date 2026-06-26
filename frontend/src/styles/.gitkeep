@@ -1,0 +1,12 @@
+/* styles/ — Global Styles & Tailwind Overrides
+ *
+ * Files in this directory:
+ * - globals.css       — Tailwind directives (@tailwind base/components/utilities)
+ * - variables.css     — CSS custom properties (design tokens)
+ * - animations.css    — Keyframe animations not covered by Tailwind
+ *
+ * Import order in main.tsx:
+ *   1. styles/globals.css
+ *   2. styles/variables.css
+ *   3. styles/animations.css
+ */

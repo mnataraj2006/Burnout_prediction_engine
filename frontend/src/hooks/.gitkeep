@@ -1,0 +1,7 @@
+// hooks/ — Custom React Hooks
+// Reusable stateful logic extracted from components:
+// - useAuth.ts         — access auth context, login/logout helpers
+// - usePrediction.ts   — fetch and cache prediction results
+// - useDebounce.ts     — debounce user input
+// - useLocalStorage.ts — persist state in localStorage
+// - useMediaQuery.ts   — responsive breakpoint detection

@@ -1,0 +1,6 @@
+# api/ — API Documentation
+# Contains:
+#   openapi.yaml             — OpenAPI 3.0 specification (auto-generated from FastAPI)
+#   endpoints.md             — Human-readable API endpoint reference
+#   authentication.md        — JWT auth flow documentation
+#   error-codes.md           — Standard error response codes

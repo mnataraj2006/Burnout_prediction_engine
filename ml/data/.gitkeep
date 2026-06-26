@@ -1,0 +1,3 @@
+# data/ — ML Data Staging
+# Place intermediate data files here (CSV, Parquet) before feeding into notebooks.
+# These files are excluded from Git via .gitignore.

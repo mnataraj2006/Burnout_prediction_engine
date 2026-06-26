@@ -1,0 +1,7 @@
+# notebooks/ — Jupyter Notebooks
+# Planned notebooks:
+# 01_eda.ipynb             — Exploratory Data Analysis
+# 02_feature_engineering.ipynb
+# 03_model_training.ipynb  — XGBoost training and hyperparameter tuning
+# 04_evaluation.ipynb      — Model evaluation metrics
+# 05_shap_analysis.ipynb   — SHAP explainability exploration

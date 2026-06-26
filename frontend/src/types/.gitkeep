@@ -1,0 +1,6 @@
+// types/ — TypeScript Type Definitions
+// Centralized interfaces and type aliases:
+// - user.types.ts        — User, Role, AuthToken
+// - employee.types.ts    — Employee, Department
+// - prediction.types.ts  — PredictionInput, PredictionResult, ShapValue
+// - api.types.ts         — ApiResponse<T>, PaginatedResponse<T>, ApiError

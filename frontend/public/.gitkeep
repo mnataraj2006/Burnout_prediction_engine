@@ -1,0 +1,8 @@
+<!-- public/ — Static Public Assets
+     Files in this directory are served at the root path (/).
+     Examples:
+       - index.html    — HTML entry point (managed by Vite)
+       - favicon.ico   — Browser tab icon
+       - robots.txt    — Search engine crawl directives
+       - manifest.json — PWA manifest
+-->

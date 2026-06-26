@@ -1,0 +1,5 @@
+# exports/ — Exported Reports
+# Static exports from Power BI for stakeholder sharing:
+#   - PDF reports (monthly snapshots)
+#   - PNG charts for presentations
+#   - CSV data exports from dashboard queries

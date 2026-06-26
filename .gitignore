@@ -1,0 +1,74 @@
+# ============================================================
+# Root-level .gitignore for Burnout Prediction Engine
+# ============================================================
+
+# ── Environment & Secrets ───────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+*.so
+
+# ── Node / Frontend ─────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+.next/
+.nuxt/
+out/
+
+# ── Docker ──────────────────────────────────────────────────
+*.log
+
+# ── ML Artifacts ────────────────────────────────────────────
+ml/models/*.pkl
+ml/models/*.joblib
+ml/models/*.json
+ml/outputs/
+dataset/raw/
+dataset/processed/
+*.csv
+*.parquet
+
+# ── IDE / Editor ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Database ────────────────────────────────────────────────
+*.db
+*.sqlite3
+
+# ── Testing ─────────────────────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/
+coverage.xml
+*.lcov
+
+# ── Jupyter ─────────────────────────────────────────────────
+.ipynb_checkpoints/

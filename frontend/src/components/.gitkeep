@@ -1,0 +1,7 @@
+// components/ — Reusable UI Components
+// This directory contains atomic and compound components:
+// - Button, Input, Modal, Card, Badge, Spinner
+// - Charts (BurnoutRiskChart, ShapWaterfallChart)
+// - Navigation (Sidebar, TopBar, Breadcrumbs)
+// - Data display (EmployeeTable, RiskBadge)
+// Each component has its own folder: ComponentName/index.tsx + ComponentName.types.ts

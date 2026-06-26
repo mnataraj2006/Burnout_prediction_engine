@@ -1,0 +1,6 @@
+// utils/ — Pure Utility Functions
+// Stateless helper functions with no React dependencies:
+// - formatters.ts     — date, number, percentage formatting
+// - validators.ts     — form field validation rules
+// - constants.ts      — app-wide constant values
+// - riskColors.ts     — map risk score to Tailwind color classes

@@ -1,0 +1,5 @@
+// contexts/ — React Context Providers
+// Global state providers using React Context + useReducer or Zustand:
+// - AuthContext.tsx    — current user, token, login/logout dispatch
+// - ThemeContext.tsx   — dark/light mode preference
+// - NotificationContext.tsx — global toast/alert queue

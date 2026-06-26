@@ -1,0 +1,6 @@
+# shap/ — SHAP Explainability Outputs
+# Stores SHAP analysis artifacts:
+#   summary_plot.png        — Global feature importance SHAP beeswarm plot
+#   waterfall_<id>.png      — Individual prediction SHAP waterfall chart
+#   shap_values.npy         — Raw SHAP values array for analysis
+#   feature_importance.csv  — Aggregated SHAP importance rankings

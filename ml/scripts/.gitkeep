@@ -1,0 +1,6 @@
+# scripts/ — Production ML Scripts
+# Standalone Python scripts for pipeline automation:
+#   train.py         — Full training pipeline (data → model artifact)
+#   evaluate.py      — Load model and compute evaluation metrics
+#   predict.py       — CLI inference tool for testing
+#   preprocess.py    — Data cleaning and feature engineering pipeline

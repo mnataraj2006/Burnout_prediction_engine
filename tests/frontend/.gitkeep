@@ -1,0 +1,7 @@
+// frontend/ — Frontend Tests (Vitest + React Testing Library)
+// Tests for:
+//   - Individual UI components (rendering, props, interactions)
+//   - Custom hooks (useAuth, usePrediction)
+//   - Form validation logic
+//   - API service mocks
+// Run: npm run test

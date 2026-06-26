@@ -1,0 +1,74 @@
+# ============================================================
+# docker-compose.yml — Burnout Prediction Engine
+# Orchestrates: backend (FastAPI), frontend (React), and MySQL
+# ============================================================
+
+version: "3.9"
+
+services:
+
+  # ── MySQL Database ──────────────────────────────────────
+  db:
+    image: mysql:8.0
+    container_name: burnout_db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - burnout_net
+
+  # ── FastAPI Backend ─────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: ../deployment/docker/Dockerfile.backend
+    container_name: burnout_backend
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app
+      - ./ml/models:/app/ml_models
+    networks:
+      - burnout_net
+
+  # ── React Frontend ──────────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: ../deployment/docker/Dockerfile.frontend
+    container_name: burnout_frontend
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - burnout_net
+
+# ── Volumes ─────────────────────────────────────────────────
+volumes:
+  db_data:
+    driver: local
+
+# ── Networks ────────────────────────────────────────────────
+networks:
+  burnout_net:
+    driver: bridge

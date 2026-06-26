@@ -1,0 +1,8 @@
+# .agent/skills/ — Custom Agent Skills
+# This directory contains project-specific agent skill definitions.
+# Skills extend the AI coding assistant's capabilities for this project.
+#
+# Add a SKILL.md file in a subdirectory to define a new skill:
+#   .agent/skills/my-skill/SKILL.md
+#
+# See: https://antigravity.dev/docs/skills for documentation.

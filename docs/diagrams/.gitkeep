@@ -1,0 +1,6 @@
+# diagrams/ — Visual Diagrams
+# Contains:
+#   er-diagram.png              — Entity-Relationship database diagram
+#   sequence-prediction.png     — Prediction request sequence diagram
+#   component-diagram.png       — System component diagram
+#   wireframes/                 — UI wireframes for frontend screens

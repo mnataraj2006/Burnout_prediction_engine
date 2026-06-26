@@ -1,0 +1,4 @@
+# dashboards/ — Power BI Project Files
+# Place .pbix Power BI Desktop files here.
+# Note: .pbix files are binary; use version control carefully.
+# Consider exporting to .pbit (template) for cleaner diffs.
